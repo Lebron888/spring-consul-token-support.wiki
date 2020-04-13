@@ -5,7 +5,7 @@
             <artifactId>spring-consul-token-support</artifactId>
             <version>1.0.0-SNAPSHOT</version>
         </dependency>
-2、import
+2、导入示例
 
 @SpringBootApplication
 @Import(YjConsulHeartbeatAutoConfiguration.class)
@@ -14,4 +14,6 @@ public class SampleBootstrap {
         SpringApplication.run(SampleBootstrap.class);
     }
 }
+
+
 
