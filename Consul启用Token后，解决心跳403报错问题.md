@@ -1,3 +1,7 @@
+错误提示：
+
+com.ecwid.consul.v1.OperationException: OperationException(statusCode=403, statusMessage='Forbidden', statusContent='Permission denied')
+
 1、添加依赖
 
         <dependency>
