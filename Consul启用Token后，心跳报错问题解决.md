@@ -10,8 +10,8 @@
 @SpringBootApplication
 @Import(YjConsulHeartbeatAutoConfiguration.class)
 public class SampleBootstrap {
-
     public static void main(String[] args) {
         SpringApplication.run(SampleBootstrap.class);
     }
 }
+
